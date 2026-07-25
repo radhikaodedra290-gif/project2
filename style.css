@@ -1,0 +1,159 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#fffaf5;
+    color:#222;
+}
+
+header{
+    width:100%;
+    padding:18px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#b71c1c;
+    position:sticky;
+    top:0;
+}
+
+.logo{
+    color:white;
+    font-size:28px;
+    font-weight:700;
+}
+
+nav a{
+    text-decoration:none;
+    color:white;
+    margin-left:25px;
+    font-weight:500;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#ffd54f;
+}
+
+.cartBtn{
+    background:#ff9800;
+    padding:8px 16px;
+    border-radius:20px;
+}
+
+.hero{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:70px 8%;
+    flex-wrap:wrap;
+}
+
+.heroText{
+    max-width:500px;
+}
+
+.heroText h1{
+    font-size:55px;
+    line-height:65px;
+    margin-bottom:20px;
+}
+
+.heroText p{
+    font-size:18px;
+    color:#555;
+    margin-bottom:30px;
+}
+
+.orderBtn{
+    background:#e53935;
+    color:white;
+    text-decoration:none;
+    padding:14px 30px;
+    border-radius:30px;
+    transition:.3s;
+}
+
+.orderBtn:hover{
+    background:#c62828;
+}
+
+.heroImage img{
+    width:450px;
+    animation:float 3s infinite ease-in-out;
+}
+
+@keyframes float{
+    0%{transform:translateY(0);}
+    50%{transform:translateY(-15px);}
+    100%{transform:translateY(0);}
+}
+
+.features{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    padding:50px 8%;
+    flex-wrap:wrap;
+}
+
+.box{
+    background:white;
+    width:300px;
+    padding:25px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.popular{
+    padding:60px 8%;
+    text-align:center;
+}
+
+.popular h2{
+    font-size:38px;
+    margin-bottom:40px;
+}
+
+.cards{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.card{
+    width:280px;
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 8px 20px rgba(0,0,0,.12);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.card h3{
+    margin-top:15px;
+}
+
+.card p{
+    color:#666;
+    padding:10px;
+}
+
+.card h4{
+    color:#d32

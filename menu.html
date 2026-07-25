@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SliceHub | Menu</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">🍕 SliceHub</div>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="menu.html">Menu</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+<a href="cart.html" class="cartBtn">Cart <span id="cartCount">0</span></a>
+</nav>
+
+</header>
+
+<section class="popular">
+
+<h2>Our Pizza Menu</h2>
+
+<input type="text"
+id="searchBox"
+placeholder="Search your favourite pizza..."
+onkeyup="searchPizza()">
+
+<div class="cards" id="pizzaList">
+
+<div class="card">
+<img src="images/margherita.jpg">
+<h3>Margherita</h3>
+<p>Classic cheese pizza</p>
+<h4>₹199</h4>
+<button onclick="addToCart('Margherita',199)">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="images/farmhouse.jpg">
+<h3>Farmhouse</h3>
+<p>Loaded with fresh vegetables</p>
+<h4>₹299</h4>
+<button onclick="addToCart('Farmhouse',299)">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="images/pepper-paneer.jpg">
+<h3>Pepper Paneer</h3>
+<p>Paneer & spicy peppers</p>
+<h4>₹349</h4>
+<button onclick="addToCart('Pepper Paneer',349)">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="images/cheeseburst.jpg">
+<h3>Cheese Burst</h3>
+<p>Extra cheese inside</p>
+<h4>₹399</h4>
+<button onclick="addToCart('Cheese Burst',399)">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="images/veggie-delight.jpg">
+<h3>Veggie Delight</h3>
+<p>Healthy & delicious</p>
+<h4>₹279</h4>
+<button onclick="addToCart('Veggie Delight',279)">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="images/mexican-green-wave.jpg">
+<h3>Mexican Green Wave</h3>
+<p>Mexican herbs & veggies</p>
+<h4>₹369</h4>
+<button onclick="addToCart('Mexican Green Wave',369)">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="images/corn-cheese.jpg">
+<h3>Corn Cheese</h3>
+<p>Sweet corn & mozzarella</p>
+<h4>₹259</h4>
+<button onclick="addToCart('Corn Cheese',259)">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="images/tandoori-paneer.jpg">
+<h3>Tandoori Paneer</h3>
+<p>Indian spicy flavour</p>
+<h4>₹379</h4>
+<button onclick="addToCart('Tandoori Paneer',379)">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="images/double-cheese.jpg">
+<h3>Double Cheese</h3>
+<p>Loaded with cheese</p>
+<h4>₹329</h4>
+<button onclick="addToCart('Double Cheese',329)">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="images/italian-special.jpg">
+<h3>Italian Special</h3>
+<p>Authentic Italian taste</p>
+<h4>₹429</h4>
+<button onclick="addToCart('Italian Special',429)">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="images/spicy-veggie.jpg">
+<h3>Spicy Veggie</h3>
+<p>For spice lovers</p>
+<h4>₹319</h4>
+<button onclick="addToCart('Spicy Veggie',319)">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="images/ultimate-cheese.jpg">
+<h3>Ultimate Cheese</h3>
+<p>Triple cheese topping</p>
+<h4>₹449</h4>
+<button onclick="addToCart('Ultimate Cheese',449)">Add to Cart</button>
+</div>
+
+</div>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
