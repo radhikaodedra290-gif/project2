@@ -217,3 +217,90 @@ nav a:hover{
 .pizzaIcon{
     font-size:180px;
 }
+.loginPage{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#fff4f0;
+}
+
+.loginBox{
+    width:350px;
+    background:white;
+    padding:35px;
+    text-align:center;
+    border-radius:16px;
+    box-shadow:0 5px 18px rgba(0,0,0,0.15);
+}
+
+.loginPizza{
+    font-size:55px;
+    margin-bottom:5px;
+}
+
+.loginBox h2{
+    margin:5px 0;
+    font-size:28px;
+}
+
+.loginBox > p{
+    color:#777;
+    margin-bottom:25px;
+}
+
+.loginBox form{
+    text-align:left;
+}
+
+.loginBox label{
+    display:block;
+    margin:13px 0 6px;
+}
+
+.loginBox input{
+    width:100%;
+    padding:11px;
+    box-sizing:border-box;
+    border:1px solid #ccc;
+    border-radius:7px;
+    outline:none;
+}
+
+.loginBox input:focus{
+    border-color:#e52b20;
+}
+
+.loginBox button{
+    width:100%;
+    padding:11px;
+    margin-top:20px;
+    border:0;
+    border-radius:7px;
+    background:#e52b20;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+}
+
+.loginBox button:hover{
+    background:#c92119;
+}
+
+.newUser{
+    font-size:14px;
+    margin-top:20px;
+}
+
+.newUser a{
+    color:#e52b20;
+    text-decoration:none;
+}
+
+.homeLink{
+    display:inline-block;
+    margin-top:15px;
+    color:#555;
+    text-decoration:none;
+    font-size:14px;
+}
