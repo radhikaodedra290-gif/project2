@@ -304,3 +304,85 @@ nav a:hover{
     text-decoration:none;
     font-size:14px;
 }
+
+.cartSection{
+    width:80%;
+    max-width:800px;
+    margin:50px auto;
+    text-align:center;
+}
+
+.cartSection h1{
+    color:#d62828;
+    margin-bottom:30px;
+}
+
+.cartItem{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#fff;
+    padding:18px 20px;
+    margin:15px 0;
+    border-radius:10px;
+    box-shadow:0 3px 10px rgba(0,0,0,0.1);
+    text-align:left;
+}
+
+.cartItem h3{
+    margin:0 0 6px;
+}
+
+.cartItem p{
+    margin:0;
+    color:#d62828;
+}
+
+.cartItem button,
+.cartBottom button{
+    border:none;
+    background:#d62828;
+    color:white;
+    padding:9px 16px;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+.cartItem button:hover,
+.cartBottom button:hover{
+    background:#b51f1f;
+}
+
+.cartBottom{
+    margin-top:30px;
+    padding:20px;
+    border-top:1px solid #ddd;
+}
+
+.emptyCart{
+    color:#777;
+    padding:30px;
+}
+.searchBox {
+    width: 350px;
+    padding: 15px 20px;
+    border: 2px solid #b71c1c;
+    border-radius: 30px;
+    outline: none;
+    font-size: 16px;
+    background: #fff;
+    color: #222;
+    box-shadow: 0 4px 12px rgba(183, 28, 28, 0.15);
+    transition: 0.3s;
+}
+
+.searchBox::placeholder {
+    color: #999;
+    font-size: 15px;
+}
+
+.searchBox:focus {
+    border-color: #ff5722;
+    box-shadow: 0 0 12px rgba(255, 87, 34, 0.4);
+    background: #fffaf5;
+}
